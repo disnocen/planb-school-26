@@ -1,0 +1,15 @@
+Normal partial signature verification:
+  signer 1: OK
+  signer 3: OK
+
+Injecting fault:
+  flipped one byte in signer 3 partial signature
+
+After corruption:
+  signer 1: OK
+  signer 3: INVALID
+
+Blame result:
+  bad signer identified: 3
+
+Aggregation refused because at least one partial signature is invalid.

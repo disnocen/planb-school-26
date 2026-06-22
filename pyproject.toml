@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frost-bip445-workshop"
+version = "0.1.0"
+description = "Educational FROST/BIP445 Bitcoin developer workshop"
+requires-python = ">=3.11"
+dependencies = [
+  "rich>=13.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,31 @@
+Backend:
+  Real BIP445 reference implementation at vendor/bip-frost-signing
+  commit: <commit>
+  educational fallback: not used
+
+Threshold policy: 2-of-3
+Selected signers: [1, 3]
+
+Threshold x-only pubkey:
+  <32-byte hex>
+
+Message, 32 bytes:
+  <32-byte hex>
+
+Round 1: nonce commitments
+  signer 1 pubnonce: <hex>
+  signer 3 pubnonce: <hex>
+  aggregate nonce: <hex>
+
+Round 2: partial signatures
+  signer 1 partial sig: <hex>
+  signer 3 partial sig: <hex>
+
+Partial signature verification:
+  signer 1: OK
+  signer 3: OK
+
+Final BIP340 signature, 64 bytes:
+  <64-byte hex>
+
+BIP340 verification: OK

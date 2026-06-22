@@ -1,0 +1,15 @@
+Part A: safe signer state machine
+  Generated nonce for session A
+  Used nonce for session A
+  Attempted reuse of session A nonce: REJECTED
+
+Part B: educational nonce-reuse algebra
+  original x:  <hex/int>
+  reused k:    <hex/int>
+  e1:          <hex/int>
+  e2:          <hex/int>
+  s1:          <hex/int>
+  s2:          <hex/int>
+  recovered x: <hex/int>
+
+Nonce reuse demonstration: recovered_x == original_x

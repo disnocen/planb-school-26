@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "purpose": "Educational 2-of-3 FROST/BIP445 workshop fixture",
+    "warning": "Do not use in production",
+    "threshold": 2,
+    "num_signers": 3,
+    "created_by": "workshop fixture generator",
+    "bip445_reference_commit": "63cf0cc986d98a326245a2811eae4eef256cc80d",
+    "backend": "Real BIP445 reference implementation at vendor/bip-frost-signing"
+  },
+  "message_hex": "21fa19cadc3f4c67ba528ea8db46a1efb79e58f1d023a63305ee94cd726869e6",
+  "threshold_public_key_xonly_hex": "6827637539b640315593b1f681903acf43a8ce645d573c9822cc9c5eb957df96",
+  "threshold_public_key_plain_hex": "026827637539b640315593b1f681903acf43a8ce645d573c9822cc9c5eb957df96",
+  "signers": [
+    {
+      "id": 1,
+      "backend_id": 0,
+      "secret_share_hex": "4f5e90aff2d8a7731bfbdfbba81d3b500a61a1d1bb73c3b8165ff0a5ff6dca0b",
+      "public_share_hex": "0324ef4d647cf31cd39622163f64e019789700a8f1093d4edd3ef3d139afcbb9f3"
+    },
+    {
+      "id": 2,
+      "backend_id": 1,
+      "secret_share_hex": "4b238bceece281b945dd01e96e9664514b5f2d606b5b1edd502fabbd35b62a0a",
+      "public_share_hex": "0286a20b816e658f409ced21b6918191240dae6ee6e3ae0696bebfef1b24b1d88e"
+    },
+    {
+      "id": 3,
+      "backend_id": 2,
+      "secret_share_hex": "46e886ede6ec5bff6fbe2417350f8d528c5cb8ef1b427a0289ff66d46bfe8a09",
+      "public_share_hex": "03ed214b5d6ff56386992163a3cc37318fa37defda17e54af2da3761df6b3b6f92"
+    }
+  ]
+}

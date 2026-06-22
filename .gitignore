@@ -1,0 +1,48 @@
+# Python environments and packaging
+.venv/
+venv/
+env/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+
+# Test, lint, type-check, and coverage outputs
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Generated slide exports
+slides/*.html
+slides/*.pdf
+
+# Local instructor materials not pushed to the public workshop repo
+instructor_notes/
+
+# Fetched reference implementation. Use `make fetch-bip445`.
+vendor/bip-frost-signing/
